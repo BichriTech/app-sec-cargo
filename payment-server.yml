@@ -1,5 +1,5 @@
 server:
-  port: 2805
+  port: 2806
 
 spring:
   data:
