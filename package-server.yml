@@ -1,10 +1,10 @@
 server:
-  port: 2805
+  port: 2806
 
 spring:
   data:
     mongodb:
-      uri: mongodb://localhost:27017/package-serv-db
+      uri: mongodb://localhost:27017/payment-serv-db
 
   mail:
     host: smtp.gmail.com
